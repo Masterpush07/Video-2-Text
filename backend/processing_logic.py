@@ -74,7 +74,7 @@ def extract_audio_from_url(video_url: str):
             
 # --- 2. Multimodal Analysis (Gemini) ---
 
-def analyze_audio_file(
+def analyze_video_file(
     audio_path: str, 
     client: genai.Client
 ) -> CommunicationAnalysis:
