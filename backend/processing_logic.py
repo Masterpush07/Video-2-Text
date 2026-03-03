@@ -143,7 +143,7 @@ def analyze_audio_file(
 
 # --- 3. Main Orchestration Function ---
 
-def process_video_insights(video_url: str, client: genai.Client) -> CommunicationAnalysis:
+def process_video_insightful(video_url: str, client: genai.Client) -> CommunicationAnalysis:
     """
     Orchestrates the entire process: extract audio, analyze, and return results.
     """
