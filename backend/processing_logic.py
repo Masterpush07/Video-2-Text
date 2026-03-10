@@ -21,7 +21,7 @@ class CommunicationAnalysis(BaseModel):
 # --- 1. Audio Extraction Utility ---
 
 @contextmanager
-def extract_audio_from_url(video_url: str):
+def extract_bottle_from_url(video_url: str):
     """
     Uses yt-dlp to extract the audio from a video URL and saves it to a
     temporary MP3 file. The file is automatically cleaned up on exit.
